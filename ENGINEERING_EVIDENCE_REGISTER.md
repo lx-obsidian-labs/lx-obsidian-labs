@@ -35,3 +35,35 @@ This register records evidence and next verification steps. A successful workflo
 7. Preserve upstream licenses and attribution.
 
 **Status:** The results above are commit-associated workflow evidence retrieved during this review. Re-run workflows after fixes and record new SHAs and run links.
+
+## Follow-up findings — 18 December 2026
+
+### LX Obsidian Portal
+
+- The 17 December 2026 SEO/canonical-link commit `5f76b28907d01f37fffaf644d3d23054062298ad` has a completed successful push workflow: [Verify portal #306](https://github.com/lx-obsidian-labs/lx-obsidian-portal/actions/runs/50005083644).
+- The combined commit-status endpoint returned no status entries, while the workflow-run endpoint independently returned the successful run. Retain the workflow run as the evidence source; do not infer additional checks.
+- Remaining work is production smoke testing of lead capture, D1 persistence, notifications and live deployment health.
+
+### Vista Watch — release and branch reconciliation
+
+- Repository metadata currently reports default branch `ios/native-preview-1.0.11`.
+- The inspected `CHANGELOG.md` on that branch identifies Android 1.0.12 / versionCode 19 as published on 17 November 2026, while 1.0.13 / versionCode 20 is explicitly in development.
+- The same branch has no push workflow run returned for inspected commit `2ef3640364d98cf18c8f97dda8e2e92405fdcd18`.
+- The deployment runbook contains older 1.0.9/1.0.11 release references. Reconcile the default branch, Android release source of truth, iOS preview branch, deployment runbook and website release manifest before claiming the repository is release-current. Do not change the default branch automatically.
+
+### SA Innovation College — exact lint remediation
+
+- Current `master` source inspection confirms `Field` is declared inside `ContactForm` in `src/components/ui/ContactForm.tsx`. This matches the React Hooks lint rule reported by the failed CI run.
+- Recommended correction: move `Field` to module scope and pass the required field value, errors, setters, icon/class helpers and refs through typed props. Keep the form's behavior unchanged; then address the remaining lint errors/warnings reported by CI, run lint and build, and test contact submission and PDF generation.
+- This is a client-facing application. No application source was changed as part of this portfolio audit. Confirm the permitted change scope before implementation.
+
+### Public marketing consistency check
+
+- A search-indexed Vista installation-guide PDF on the LX website still labels the app as Vista Cinema and lists version 1.0.10. The repository changelog identifies the product as Vista Watch and documents 1.0.12 as the published Android release. Check the live downloads page, PDF guide, manifest and screenshots for consistent product naming and version information before using Vista as a flagship hiring case study.
+
+## Next execution order
+
+1. Reconcile Vista Watch branch/release documentation and website download collateral.
+2. Re-run the LX Portal verification workflow after the latest SEO commit and perform a controlled production lead-capture smoke test.
+3. Obtain approval for SA Innovation College's client-source lint remediation; then fix, test and record a new commit/run.
+4. Resolve LX Mail Intelligence Worker authentication, tenant isolation, outbound-host restrictions and Tauri CSP before presenting it as production-ready.
