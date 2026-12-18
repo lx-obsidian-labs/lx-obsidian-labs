@@ -1,131 +1,60 @@
 # Nathan Vilane
-### Software Engineer · Founder, LX Obsidian Labs · Product Builder
+**Software Engineer (Full-Stack, Mobile, AI Automation) · Founder, LX Obsidian Labs**
 
-**I design, engineer and ship software products, business platforms and automation systems — from the user-facing experience to backend services, integrations and cloud deployment.**
+I build practical software products end-to-end: web platforms, Android apps, automation tools, and the infrastructure around them. My work spans TypeScript/Next.js, Python, Flutter/Kotlin, Cloudflare/Vercel deployments, and AI-assisted workflows.
 
-I am the founder of **LX Obsidian Labs**, an African software engineering studio founded in Eswatini in 2016 and continued from South Africa after my relocation in 2020. I am based in Middelburg, Mpumalanga, South Africa, and available for software engineering opportunities, remote collaboration and international projects.
+- 📍 Middelburg, Mpumalanga, South Africa (remote-ready)
+- 💼 Open to: Software Engineer / Full-Stack / Mobile / AI Automation roles (remote or relocation)
+- 🌐 Company: [lxobsidianportal.co.za](https://www.lxobsidianportal.co.za)
+- 📫 Contact: [vilanenathan@gmail.com](mailto:vilanenathan@gmail.com)
+- 🧭 GitHub: [github.com/lx-obsidian-labs](https://github.com/lx-obsidian-labs)
 
-[Company website](https://www.lxobsidianportal.co.za) · [Company portfolio](https://www.lxobsidianportal.co.za/portfolio) · [Contact directory](https://www.lxobsidianportal.co.za/about) · [Email Nathan](mailto:nathan@lxobsidianportal.co.za)
+## What I bring
 
----
+- **Product delivery:** take ideas from rough requirements to shipped prototypes and deployed apps.
+- **Full-stack execution:** frontend UX, backend/API integration, data models, auth, deployment, and docs.
+- **Mobile + web range:** Flutter/Android work alongside modern TypeScript web stacks.
+- **Automation mindset:** build tools that reduce manual work (AI workflows, CLIs, internal systems).
+- **Engineering discipline:** security-aware implementation, clear documentation, and honest status reporting.
 
-## What I do
+## Featured projects
 
-I work across the software delivery lifecycle: understanding a real problem, researching constraints, shaping requirements, designing architecture and user experience, implementing the solution, validating behaviour, documenting trade-offs and preparing releases.
+| Project | What it is | Stack | Link |
+|---|---|---|---|
+| **LX Music** | Music streaming + creator-platform prototype (Android) | Flutter, Dart, audio services, local storage | [Repo](https://github.com/lx-obsidian-labs/lx-music) |
+| **LX Mail Intelligence** | Desktop email workspace prototype with AI/relay workflows | Tauri, React, TypeScript, Cloudflare Workers | [Repo](https://github.com/lx-obsidian-labs/Lx-Mail-Intelligence) |
+| **Revona CLI** | Agentic developer CLI with workspace safety boundaries | Python, CLI tooling, CI smoke tests | [Repo](https://github.com/lx-obsidian-labs/revona-cli) |
+| **PRIMORA** | Programming-language research project (.pri spec + interpreter) | Python, AST/runtime, docs/tests | [Repo](https://github.com/lx-obsidian-labs/PRIMORA) |
+| **Synapse Social** | Social media management/automation prototype (monorepo) | TypeScript, web app, extension workflows | [Repo](https://github.com/lx-obsidian-labs/synapse-social) |
+| **LX Obsidian Portal** | Company site and product showcase | Next.js/TypeScript, Cloudflare | [Repo](https://github.com/lx-obsidian-labs/lx-obsidian-portal) |
 
-- **Full-stack engineering:** responsive web applications, portals, SaaS products, APIs and business platforms.
-- **Mobile engineering:** Android and cross-platform applications, product workflows and release preparation.
-- **AI engineering and automation:** AI-enabled applications, agent workflows, model integrations and practical business automation.
-- **Cloud and platform engineering:** Cloudflare-based applications, serverless functions, data services, deployment pipelines and operational tooling.
-- **Business technology:** CRM, learning platforms, ecommerce, document workflows, dashboards and management systems.
-- **Technical operations and education:** experience supporting computer-lab environments, examination preparation, workstation setup, network printing, software and training delivery.
+## Core stack
 
-## Technical toolkit
+**Languages:** TypeScript, JavaScript, Python, Dart/Kotlin, SQL  
+**Web:** React, Next.js, Node.js, Tailwind, REST APIs  
+**Mobile:** Flutter, Android (Kotlin)  
+**Cloud/DevOps:** Cloudflare (Workers/Pages/D1), Vercel, GitHub Actions, Linux  
+**Data:** PostgreSQL, SQLite, Cloudflare D1  
+**AI/Automation:** LLM integrations, agent/tooling workflows, prompt-driven automation systems
 
-The technologies below reflect languages, frameworks and platforms represented across my repositories and project work. They are not a claim of equal proficiency in every tool; individual project READMEs identify the actual implementation and maturity.
+## How I work
 
-| Area | Technologies |
-| --- | --- |
-| Languages | TypeScript, JavaScript, Python, Kotlin, Dart, HTML, CSS, SQL, Rust |
-| Web and frontend | React, Next.js, Vite, responsive web interfaces, HTML/CSS |
-| Backend and APIs | Node.js, Python services and tooling, REST APIs, serverless functions |
-| Mobile and desktop | Flutter, native Android/Kotlin, Jetpack Compose, Tauri 2, Rust |
-| Data and persistence | PostgreSQL, Cloudflare D1, SQL, local application storage |
-| Cloud and delivery | Cloudflare Pages, Workers, D1, Wrangler, GitHub Actions, CI/CD |
-| AI and integrations | NVIDIA NIM, Cloudflare AI integrations, model APIs, agent workflows, TMDB and other service APIs |
-| Engineering workflow | Git, GitHub, automated testing, debugging, architecture documentation, security reviews and release planning |
+1. Understand the real problem and constraints.
+2. Design a simple, usable workflow.
+3. Build incrementally with validation.
+4. Document trade-offs and deployment steps clearly.
+5. Improve based on feedback and real usage.
 
-## Selected engineering work
+## Selected engineering principles
 
-These projects demonstrate different parts of my engineering practice. Their implementation status varies; each repository documents what is implemented, what is still planned and what has or has not been independently verified.
+- Ship useful increments, not vague promises.
+- Prefer maintainable systems over flashy demos.
+- Be explicit about what is verified vs. planned.
+- Treat security, permissions, and data handling as first-class concerns.
 
-| Project | Engineering focus | Repository |
-| --- | --- | --- |
-| **LX Obsidian Portal** | Company platform, product catalogue, lead workflows and Cloudflare application architecture | [Explore](https://github.com/lx-obsidian-labs/lx-obsidian-portal) |
-| **Revona CLI** | Python developer tooling and AI-assisted engineering workflows | [Explore](https://github.com/lx-obsidian-labs/revona-cli) |
-| **Vista Watch** | Native Android entertainment application, TV support, AI assistant and release infrastructure | [Explore](https://github.com/lx-obsidian-labs/vista-watch) |
-| **LX Mail Intelligence** | React/TypeScript desktop workspace with Tauri and optional Cloudflare Workers | [Explore](https://github.com/lx-obsidian-labs/Lx-Mail-Intelligence) |
-| **LX Music** | Android application engineering and packaging workflows | [Explore](https://github.com/lx-obsidian-labs/lx-music) |
-| **LX Pocket Business** | Mobile-first business productivity application | [Explore](https://github.com/lx-obsidian-labs/Lx_pocket_business) |
-| **SA Innovation College** | Education website using a headless WordPress and Next.js direction | [Explore](https://github.com/lx-obsidian-labs/sa-innovation-college) |
-| **MMS Platform** | Digital systems for mining and vocational training workflows | [Explore](https://github.com/lx-obsidian-labs/mms-platform) |
-| **All Things Store** | Ecommerce storefront and retail workflows | [Explore](https://github.com/lx-obsidian-labs/all-things-store) |
-| **LX V-Rides** | Flutter passenger/driver ride-hailing product architecture and shared design system | [Explore](https://github.com/lx-obsidian-labs/Lx-VRides) |
+## Additional background
 
-Other work includes Synapse Social, Nexus AI, Edu Learn, Made in Africa, EC Tech Hub, Crankified's Beauty Bar, Newton's 4th Training Academy, LX VPN, PDF Studio and additional internal product experiments. Private and client-specific repositories are not represented as public source code.
-
-## Building products with commercial context
-
-LX Obsidian Labs is not only a code repository. It is a working software business focused on turning operational needs into useful digital products.
-
-The studio's service areas include:
-
-- Websites, web applications and SaaS platforms
-- Android, iOS and cross-platform mobile applications
-- AI agents, workflow automation and integrations
-- CRM, ERP, POS, MIS and custom business systems
-- Cloud architecture, APIs, databases, CI/CD and infrastructure
-- Product design, user experience and technical documentation
-
-I value clear scope, practical problem-solving, honest delivery claims and maintainable implementation. A polished interface matters, but it must be supported by dependable behaviour, sound engineering decisions and clear operational boundaries.
-
-## Professional background and working principles
-
-My experience combines hands-on software development with real-world technical operations and education. My work in training environments has included computer-lab maintenance, preparing systems for examinations, workstation setup, network printing and supporting software-based learning.
-
-My engineering approach is research-first and evidence-led:
-
-1. Understand the user, business problem and constraints.
-2. Research the domain and evaluate appropriate technologies.
-3. Define architecture, interfaces, risks and acceptance criteria.
-4. Build in reviewable increments with clear documentation.
-5. Test the behaviour being claimed, including failure paths.
-6. Protect credentials, user data and operational boundaries.
-7. Document what works, what remains incomplete and what should happen next.
-
-I prefer useful systems over technology theatre, clear communication over inflated claims, and finished, maintainable work over superficial demonstrations.
-
-## LX Obsidian Labs — story and identity
-
-LX Obsidian Labs began in Eswatini in 2016, founded on the conviction that meaningful technology can be designed and built from anywhere in Africa. After relocating to South Africa in 2020, I continued developing the studio and its products from there.
-
-The name represents an engineering mindset: deliberate, resilient, precise and built with purpose. The studio's identity uses **Obsidian Black (#0B0B0F)** and **Electric Blue (#2E6BFF)**. Its mission is to make practical software, AI and digital infrastructure accessible to businesses while building products with a wider international outlook.
-
-Learn more: [Our story](https://www.lxobsidianportal.co.za/about) · [Services](https://www.lxobsidianportal.co.za/services) · [Portfolio](https://www.lxobsidianportal.co.za/portfolio)
-
-## Contact and opportunities
-
-For employment, engineering collaboration, partnerships and client enquiries, use the appropriate business channel:
-
-| Department | Email |
-| --- | --- |
-| Founder / direct | [nathan@lxobsidianportal.co.za](mailto:nathan@lxobsidianportal.co.za) |
-| Sales and quotations | [sales@lxobsidianportal.co.za](mailto:sales@lxobsidianportal.co.za) |
-| General information | [info@lxobsidianportal.co.za](mailto:info@lxobsidianportal.co.za) |
-| Technical support | [support@lxobsidianportal.co.za](mailto:support@lxobsidianportal.co.za) |
-| Accounts and billing | [accounts@lxobsidianportal.co.za](mailto:accounts@lxobsidianportal.co.za) |
-| Partnerships | [partnerships@lxobsidianportal.co.za](mailto:partnerships@lxobsidianportal.co.za) |
-| Careers | [careers@lxobsidianportal.co.za](mailto:careers@lxobsidianportal.co.za) |
-| Administration | [admin@lxobsidianportal.co.za](mailto:admin@lxobsidianportal.co.za) |
-| General / hello | [hello@lxobsidianportal.co.za](mailto:hello@lxobsidianportal.co.za) |
-| Personal contact | [vilanenathan@gmail.com](mailto:vilanenathan@gmail.com) |
-
-**Website:** https://www.lxobsidianportal.co.za  
-**GitHub:** https://github.com/lx-obsidian-labs  
-**Location:** Middelburg, Mpumalanga, South Africa  
-**Availability:** Software engineering roles, remote work, technical collaboration and international projects.
+Beyond software, I bring hands-on engineering/training exposure (NATED mechanical/electrical/chemical studies, millwright training, mining machinery/SHE certifications) and business coursework (N5 Business Management). That mix helps me communicate well across technical and operational teams.
 
 ---
-
-## Review the engineering evidence
-
-- [Repository audit and next steps](REPOSITORY_AUDIT_2026.md)
-- [Engineering evidence register](ENGINEERING_EVIDENCE_REGISTER.md)
-- [Portfolio evaluation standard](PORTFOLIO_EVALUATION.md)
-- [Contribution guidelines](CONTRIBUTING.md)
-
-I aim to make every repository understandable to another engineer: its purpose, setup, architecture, test strategy, security considerations, known limitations and release status should be discoverable without relying on marketing language.
-
----
-
-*This profile is a curated overview of my engineering and product work. Project maturity, ownership, licensing, deployment and verification status differ by repository. Please consult each project's documentation and license before reuse.*
+If you're hiring for a builder who can own features end-to-end and learn fast, I’d be glad to talk.
