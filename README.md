@@ -119,7 +119,9 @@ For employment, engineering collaboration, partnerships and client enquiries, us
 
 ## Review the engineering evidence
 
-- [Repository audit and next steps](REPOSITORY_AUDIT_2026.md)
+- [Current GitHub portfolio audit — 18 December 2026](PORTFOLIO_AUDIT_2026-12-18.md)
+- [Technical stack and engineering capabilities](TECHNICAL_STACK.md)
+- [Historical repository audit and next steps](REPOSITORY_AUDIT_2026.md)
 - [Engineering evidence register](ENGINEERING_EVIDENCE_REGISTER.md)
 - [Portfolio evaluation standard](PORTFOLIO_EVALUATION.md)
 - [Contribution guidelines](CONTRIBUTING.md)
