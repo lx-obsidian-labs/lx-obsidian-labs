@@ -8,6 +8,7 @@ I build practical software products end-to-end: web platforms, Android apps, aut
 - 🌐 Company: [lxobsidianportal.co.za](https://www.lxobsidianportal.co.za)
 - 📫 Contact: [vilanenathan@gmail.com](mailto:vilanenathan@gmail.com)
 - 🧭 GitHub: [github.com/lx-obsidian-labs](https://github.com/lx-obsidian-labs)
+- 📘 Facebook: [facebook.com/sphesihle.nathanvilane](https://www.facebook.com/sphesihle.nathanvilane/)
 
 ## What I bring
 
