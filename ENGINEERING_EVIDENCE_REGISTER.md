@@ -67,3 +67,15 @@ This register records evidence and next verification steps. A successful workflo
 2. Re-run the LX Portal verification workflow after the latest SEO commit and perform a controlled production lead-capture smoke test.
 3. Obtain approval for SA Innovation College's client-source lint remediation; then fix, test and record a new commit/run.
 4. Resolve LX Mail Intelligence Worker authentication, tenant isolation, outbound-host restrictions and Tauri CSP before presenting it as production-ready.
+
+## README accuracy refresh — 18 December 2026
+
+The following project READMEs were updated and re-fetched after commit to confirm the new status text is present:
+
+| Repository | Documentation commit | Change |
+| --- | --- | --- |
+| [LX Obsidian Portal](https://github.com/lx-obsidian-labs/lx-obsidian-portal) | [8782240](https://github.com/lx-obsidian-labs/lx-obsidian-portal/commit/878224031feb60a062f4d585fb7125d65c64bc6c) | Replaced stale November CI claim with the inspected 17 December successful workflow #306; explicitly separates CI from production lead-delivery verification. |
+| [Revona CLI](https://github.com/lx-obsidian-labs/revona-cli) | [31ebf2b](https://github.com/lx-obsidian-labs/revona-cli/commit/31ebf2be8fe17ab873141c915ba892e89e181fa8) | Updated to inspected workflow #25 and added a clear warning that shell execution is not a hardened sandbox. |
+| [Vista Watch](https://github.com/lx-obsidian-labs/vista-watch) | [83093f0](https://github.com/lx-obsidian-labs/vista-watch/commit/83093f0f336043e06673e6755a7eb633bd2993b2) | Corrected download-page branding, documented the Android release line, disclosed the default-branch mismatch and marked the inspected commit's CI as not verified. |
+
+These were documentation-only commits. No application source, release artifact, default branch setting, deployment or signing configuration was changed.
