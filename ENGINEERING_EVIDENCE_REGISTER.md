@@ -59,7 +59,7 @@ This register records evidence and next verification steps. A successful workflo
 
 ### Public marketing consistency check
 
-- A search-indexed Vista installation-guide PDF on the LX website still labels the app as Vista Cinema and lists version 1.0.10. The repository changelog identifies the product as Vista Watch and documents 1.0.12 as the published Android release. Check the live downloads page, PDF guide, manifest and screenshots for consistent product naming and version information before using Vista as a flagship hiring case study.
+- The live [LX downloads page](https://www.lxobsidianportal.co.za/downloads) currently identifies Vista Watch 1.0.12 as the Android phone/TV release and clearly labels the iOS 1.0.11 artifact as unsigned. A separately indexed installation-guide PDF still uses the older Vista Cinema name and 1.0.10 version. Refresh that PDF so the downloadable collateral matches the live page, repository changelog and release manifest before using Vista as a flagship hiring case study.
 
 ## Next execution order
 
