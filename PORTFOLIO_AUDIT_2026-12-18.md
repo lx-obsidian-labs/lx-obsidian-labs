@@ -72,6 +72,33 @@ The committed security guide states that the Workers are unauthenticated, the em
 
 The README describes separate passenger and driver Flutter foundations and an initial API contract. It also states that authentication, dispatch, GPS streaming, payments, push notifications and realtime trip events are not implemented. This is the correct level of honesty; do not market it as a live ride-hailing service yet.
 
+## Latest inspected CI evidence
+
+The following results were retrieved for the latest commit returned by GitHub commit search in each repository during this review. A successful workflow is evidence only for the checks that workflow actually ran; it does not certify production readiness.
+
+| Repository | Inspected commit | Workflow result | Interpretation |
+| --- | --- | --- | --- |
+| [LX Obsidian Portal](https://github.com/lx-obsidian-labs/lx-obsidian-portal/commit/5f76b28907d01f37fffaf644d3d23054062298ad) | `5f76b28907d01f37fffaf644d3d23054062298ad` | [Verify portal run #306](https://github.com/lx-obsidian-labs/lx-obsidian-portal/actions/runs/50005083644) — **success** | Workflow completed successfully for this commit. |
+| [Revona CLI](https://github.com/lx-obsidian-labs/revona-cli/commit/8d88851e19835627f48af76421652f78f24611c8) | `8d88851e19835627f48af76421652f78f24611c8` | [Python package smoke test #25](https://github.com/lx-obsidian-labs/revona-cli/actions/runs/42397248284) — **success** | Workflow completed successfully; security limitations in the README remain separate and unresolved. |
+| [Vista Watch](https://github.com/lx-obsidian-labs/vista-watch/commit/2ef3640364d98cf18c8f97dda8e2e92405fdcd18) | `2ef3640364d98cf18c8f97dda8e2e92405fdcd18` | No push workflow run returned for this commit | **Not verified by this check.** This is not proof that the application fails to build. |
+| [LX Mail Intelligence](https://github.com/lx-obsidian-labs/Lx-Mail-Intelligence/commit/24b622e458f09eb0259de36318a906aac4111d2f) | `24b622e458f09eb0259de36318a906aac4111d2f` | [Validate run #87](https://github.com/lx-obsidian-labs/Lx-Mail-Intelligence/actions/runs/47686621500) — **success** | Validation workflow completed successfully; documented Worker security gaps remain open. |
+| [SA Innovation College](https://github.com/lx-obsidian-labs/sa-innovation-college/commit/ed7d16dcde8a1821533a7dc1815b1bfee8b75ba9) | `ed7d16dcde8a1821533a7dc1815b1bfee8b75ba9` | [Verify Next.js run #4](https://github.com/lx-obsidian-labs/sa-innovation-college/actions/runs/42397603147) — **failure**; [cPanel deploy run #15](https://github.com/lx-obsidian-labs/sa-innovation-college/actions/runs/42397603104) — **failure** | Lint failed before the build step ran. The inspected log reports 32 errors and 14 warnings. The Vercel status check on the same commit also reported failure. |
+| [MMS Platform](https://github.com/lx-obsidian-labs/mms-platform/commit/4fd8f91a4cd712f1ff8cbd63f74ea7f73fe241fc) | `4fd8f91a4cd712f1ff8cbd63f74ea7f73fe241fc` | [Verify Next.js run #3](https://github.com/lx-obsidian-labs/mms-platform/actions/runs/42397252348) — **success** | Verification workflow completed successfully; the Vercel status check on the same commit also reported success. |
+
+### SA Innovation College — actionable CI defect
+
+The failed lint job identifies a React Hooks `react-hooks/static-components` error in `src/components/ui/ContactForm.tsx`: the `Field` component is declared inside the parent component's render scope and then instantiated during render. The lint output reports 32 errors and 14 warnings across the project. The production build step was skipped after lint failed.
+
+Recommended repair sequence:
+
+1. Move `Field` to module scope and pass the required form state and handlers through explicit props, or replace it with a typed field-rendering helper that does not create nested React component types during render.
+2. Re-run the repository's lint command and address all remaining errors rather than suppressing the rule globally.
+3. Resolve accessibility warnings, especially missing image `alt` attributes.
+4. Run the production build and relevant contact/application/PDF flow tests.
+5. Confirm the cPanel and Vercel deployment integrations separately; do not infer deployment health from a successful local build.
+
+This audit records the failure and diagnosis; it does not modify the client-facing application code.
+
 ## Recommended remediation order
 
 ### Phase 1 — Profile conversion and discovery
