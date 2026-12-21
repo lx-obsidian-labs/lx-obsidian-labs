@@ -1,6 +1,6 @@
 # Documentation index — LX Obsidian Labs
 
-**Updated:** 2026-11-07
+**Updated:** 2026-12-21
 
 This index provides a single entry point for company engineering documentation. It records documentation availability, **not certification that the software works in production**.
 
@@ -69,3 +69,8 @@ This index provides a single entry point for company engineering documentation. 
 6. Review and date documentation when significant implementation changes occur.
 
 **Current boundary:** The portfolio index, audit and several project READMEs have been updated. Complete documentation sign-off still depends on reviewing remaining repositories, confirming client permissions and collecting build, test and deployment evidence.
+
+
+## Portfolio documentation review — 21 December 2026
+
+- [Portfolio Documentation Review](PORTFOLIO_DOCUMENTATION_REVIEW_2026-12-21.md) — current 43-repository inventory, selected README/source review, repositories updated in this pass, and remaining audit sequence. The inventory is 29 public and 14 private repositories as of this review. This is a documentation inventory, not a full technical or production audit.
