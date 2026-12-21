@@ -17,7 +17,7 @@ The standard covers purpose/audience, maturity honesty, reproducible setup, arch
 - Eleven private repositories received documentation updates.
 - README navigation was fetched and confirmed for all twenty substantive documentation updates.
 
-A second portfolio-wide discoverability pass established a documentation index for **all 29 public repositories**: nineteen missing indexes were added and linked from their READMEs; the other ten already had an index or central documentation entry. One additional private repository received a documentation index. One empty private project received a README and a project-brief-required document instead of invented product specifications.
+A second portfolio-wide discoverability pass established a documentation index for **all 43 repositories**: every public and private repository now has a `docs/DOCS_INDEX.md` or equivalent central index, linked from its root README. Missing indexes were added rather than copying boilerplate specifications. One empty private project received a README and project-brief-required document instead of invented product specifications.
 
 Private repository names and links are intentionally omitted from this public portfolio report.
 
@@ -70,8 +70,8 @@ One secondary CRM workspace was found to match the primary CRM's inspected app m
 ## Verification performed
 
 - README navigation was fetched and confirmed for the twenty substantive documentation updates.
-- Documentation indexes now exist for all 29 public repositories, with links added to the relevant READMEs; a separate index was also added to a private multi-app repository.
-- The empty private project has a README and brief-required document instead of invented product specifications.
+- Documentation indexes or equivalent entry points now exist for all 43 repositories and are linked from their root README files.
+- The empty private project has a README, documentation index and brief-required document instead of invented product specifications.
 - Repository source and package manifests were inspected where relevant to avoid inventing architecture or commands.
 - No application source, secrets, repository visibility or deployment settings were changed.
 - No builds, tests, migrations, live API calls, production smoke tests or penetration tests were executed.
@@ -85,4 +85,4 @@ One secondary CRM workspace was found to match the primary CRM's inspected app m
 5. Review security, dependencies, deployment, backups, monitoring and rollback separately.
 6. Record CI and production evidence against exact commits and environments.
 
-**Updated status:** Twenty repositories received substantive documentation improvements, and all 29 public repositories now have a documentation index or equivalent linked entry point. This is a strong documentation standardization pass, not a completed technical audit or a portfolio-wide 9/10 certification.
+**Updated status:** Twenty repositories received substantive documentation improvements, and all 43 repositories now have a documentation index or equivalent linked entry point. This completes the portfolio-wide documentation navigation standardization. Individual rubric scoring, full source reconciliation and build/test/production verification remain outstanding; no 9/10 certification is claimed.
