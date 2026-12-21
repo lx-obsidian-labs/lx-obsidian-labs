@@ -86,3 +86,4 @@ The [portfolio review](PORTFOLIO_DOCUMENTATION_REVIEW_2026-12-21.md) now records
 
 - [Technical Audit Batch 02](TECHNICAL_AUDIT_BATCH_02_2026-12-21.md) — preliminary static scores and prioritized findings for five additional repositories. Executable checks and remaining portfolio reviews are outstanding.
 - [Technical Audit Batch 03](TECHNICAL_AUDIT_BATCH_03_2026-12-21.md) — preliminary static scores and prioritized findings for five additional repositories. Executable checks and the remaining portfolio reviews are outstanding.
+- [Technical Audit Batch 04](TECHNICAL_AUDIT_BATCH_04_2026-12-21.md) — preliminary static scores and prioritized findings for five additional repositories. TextToPDF AI and Vista Operations Consoles contain critical authorization gaps requiring verification/remediation; no executable or production tests were run in this batch.
