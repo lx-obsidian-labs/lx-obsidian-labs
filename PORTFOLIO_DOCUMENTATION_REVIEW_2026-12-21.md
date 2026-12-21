@@ -1,33 +1,29 @@
 # Portfolio Documentation Review — 21 December 2026
 
-**Account:** lx-obsidian-labs  
-**Inventory:** 43 repositories — 29 public and 14 private at the time of review.  
-**Review type:** Public-repository README and selected manifest/source review, plus documentation improvements. This is not a complete code, security, CI or deployment audit.
+**Account inventory:** 43 repositories — 29 public and 14 private at the time of review.  
+**Review type:** Portfolio README review, selected source/manifest inspection and documentation improvements. This is not a full code, security, CI or deployment audit.
 
 ## Documentation benchmark
 
-[RIVET SOCIETY](https://github.com/lx-obsidian-labs/RIVET-SOCIETY) is the reference standard. Its documentation separates product scope, architecture, data model, API contracts, security/privacy, testing, deployment, roadmap, decisions, release criteria and evidence.
+The private flagship product documentation set selected by the owner was used as the structural benchmark. The portfolio [Documentation Quality Standard](DOCUMENTATION_QUALITY_STANDARD.md) provides the weighted 100-point rubric.
 
-The [Documentation Quality Standard](DOCUMENTATION_QUALITY_STANDARD.md) is the scoring rubric. Repositories must be assessed against their own source and product type. Do not copy irrelevant requirements into asset collections, research projects or third-party derivatives.
+The standard covers purpose/audience, maturity honesty, reproducible setup, architecture/data flow, verification, security/privacy, deployment/operations, licensing/provenance and navigation/maintenance. Project documentation is tailored to the actual product type; an asset library or third-party derivative should not receive irrelevant application documentation.
 
-## Changes committed in this review
+## Changes committed
 
-| Repository | Changes |
-|---|---|
-| [Crane International](https://github.com/lx-obsidian-labs/crane-international) | Replaced placeholder README; added documentation index, product specification, architecture, implementation status, security/privacy, testing and release operations. |
-| [LX Music](https://github.com/lx-obsidian-labs/lx-music) | Replaced boilerplate README; reconciled Flutter client and Express backend architecture; added implementation status, security/privacy, testing and roadmap. |
-| [Synapse Social](https://github.com/lx-obsidian-labs/synapse-social) | Added documentation index and implementation-status register; improved README navigation and maturity/verification wording. |
-| [TextToPDF AI](https://github.com/lx-obsidian-labs/texttopdf-ai) | Added product, architecture, implementation status, security/privacy and testing/release documentation; linked from README. |
-| [Nexus AI](https://github.com/lx-obsidian-labs/nexus-ai) | Added a source-cautious product, architecture, status, security and testing documentation set; linked from README. |
-| [EC Tech Hub](https://github.com/lx-obsidian-labs/ec-tech-hub) | Added product, architecture, implementation status, security and testing documentation; linked from README. |
-| [All Things Store](https://github.com/lx-obsidian-labs/all-things-store) | Added product, integration architecture, implementation status, security and operations/testing documentation; linked from README. |
-| [RIVET SOCIETY](https://github.com/lx-obsidian-labs/RIVET-SOCIETY) | Reviewed as benchmark; no product files changed. |
+**Twenty repositories received new or expanded documentation and README navigation:**
 
-Changes were committed to the existing default branches. No application source, repository visibility, secrets or deployment settings were changed.
+- Nine public repositories received documentation updates.
+- Eleven private repositories received documentation updates.
+- README navigation was fetched and confirmed for all twenty updated repositories.
+- A documentation index was fetched and confirmed in nineteen repositories.
+- One empty repository received a README and a project-brief-required document instead of invented product specifications.
+
+Private repository names and links are intentionally omitted from this public portfolio report.
 
 ## Public repository inventory
 
-The public repository README files were reviewed at a portfolio level. The following repositories already contain substantial project-specific documentation or verification notes; they were not rewritten merely to make the documentation look uniform:
+The public README inventory was reviewed. The following projects already have substantial documentation or evidence notes and were not rewritten merely for uniformity:
 
 - [LX Obsidian Portal](https://github.com/lx-obsidian-labs/lx-obsidian-portal)
 - [Revona CLI](https://github.com/lx-obsidian-labs/revona-cli)
@@ -36,69 +32,56 @@ The public repository README files were reviewed at a portfolio level. The follo
 - [LX Obsidian](https://github.com/lx-obsidian-labs/lx-obsidian)
 - [Crankified's Beauty Bar](https://github.com/lx-obsidian-labs/crankifieds-beauty-bar)
 - [LX Obsidian CLI](https://github.com/lx-obsidian-labs/lx-obsidian-cli) — upstream T3 Code provenance is explicitly disclosed.
-- [God's Clay Media](https://github.com/lx-obsidian-labs/gods-clay-media) — asset provenance and rights are correctly treated as unresolved.
-- [Brand Assets](https://github.com/lx-obsidian-labs/brand-assets) — asset inventory and brand guidelines are present; README notes that named PNG exports are not stored yet.
+- [God's Clay Media](https://github.com/lx-obsidian-labs/gods-clay-media) — asset provenance and rights are treated as unresolved.
+- [Brand Assets](https://github.com/lx-obsidian-labs/brand-assets) — brand guidelines and an asset inventory are present; the README notes that named PNG exports are not stored yet.
 - [MMS Platform](https://github.com/lx-obsidian-labs/mms-platform)
 - [LX Pocket Business](https://github.com/lx-obsidian-labs/Lx_pocket_business)
 - [LX Mail Intelligence](https://github.com/lx-obsidian-labs/Lx-Mail-Intelligence)
 - [PRIMORA](https://github.com/lx-obsidian-labs/PRIMORA)
 - [Vista Watch](https://github.com/lx-obsidian-labs/vista-watch) — branch/release source reconciliation remains important.
 - [Obsidian Research](https://github.com/lx-obsidian-labs/Obsidian-Research)
-- [LX V-Rides](https://github.com/lx-obsidian-labs/Lx-VRides)
 - [Pracfolio](https://github.com/lx-obsidian-labs/pracfolio)
-- [Revona Desktop](https://github.com/lx-obsidian-labs/revona-desktop)
 - [Freefall](https://github.com/lx-obsidian-labs/freefall) — preserve upstream attribution and license boundaries.
 
-Other public README reviews covered [LX Obsidian Labs Website](https://github.com/lx-obsidian-labs/lx-obsidian-labs-website), [Hookd](https://github.com/lx-obsidian-labs/hookd), [LX Education Website](https://github.com/lx-obsidian-labs/lxobsidianportal), [Incognito Party](https://github.com/lx-obsidian-labs/incognito-party), [Edu Learn](https://github.com/lx-obsidian-labs/e-learning-platform), and [Vista Operations Consoles](https://github.com/lx-obsidian-labs/vista-operations-consoles). Their existing documentation and evidence notes should be reconciled against source and current deployment before sign-off.
+Other public README reviews covered [LX Obsidian Labs Website](https://github.com/lx-obsidian-labs/lx-obsidian-labs-website), [Hookd](https://github.com/lx-obsidian-labs/hookd), [LX Education Website](https://github.com/lx-obsidian-labs/lxobsidianportal), [Incognito Party](https://github.com/lx-obsidian-labs/incognito-party), [Nexus AI](https://github.com/lx-obsidian-labs/nexus-ai), [Edu Learn](https://github.com/lx-obsidian-labs/e-learning-platform), [All Things Store](https://github.com/lx-obsidian-labs/all-things-store), [EC Tech Hub](https://github.com/lx-obsidian-labs/ec-tech-hub), [Synapse Social](https://github.com/lx-obsidian-labs/synapse-social), [MMS Platform](https://github.com/lx-obsidian-labs/mms-platform), [Crane International](https://github.com/lx-obsidian-labs/crane-international), [LX Music](https://github.com/lx-obsidian-labs/lx-music) and [the mining-education website](https://github.com/lx-obsidian-labs/lxobsidianportal).
 
 ## Private repository review boundary
 
-The account inventory confirms 14 private repositories. Source and manifest inspection was possible for the selected private projects, and nine private repositories received documentation updates during the follow-up pass. The private inventory is intentionally not enumerated in this public report.
+The account inventory confirms 14 private repositories. Selected private projects were inspected through their available source files and manifests; eleven received documentation additions or updates. The remaining private projects already had substantial documentation or were empty placeholders.
 
-Five other private projects already had substantial documentation or were empty/placeholder repositories requiring an approved brief. The empty project received a README and a brief-required document rather than invented product specifications.
+The private inventory is intentionally not enumerated in this public report. The individual private repositories contain their own documentation changes.
 
-The secondary CRM repository was found to have the same inspected app package, README and Prisma schema as the primary CRM. Its documentation now records the duplicate/alternate-repository question and advises against maintaining two production sources of truth until ownership is confirmed.
+One secondary CRM workspace was found to match the primary CRM's inspected app manifest, app README and Prisma schema. Its own documentation now records the unresolved duplicate/alternate-repository relationship and advises against maintaining two production sources of truth until ownership is confirmed.
 
-## Evidence-based risks and open work
+## Important engineering findings
 
-- README review does not prove every linked document exists, is current or agrees with implementation.
-- Existing documents are not automatically approved or verified merely because they are detailed.
-- The TextToPDF AI documentation is based on README and dependency manifests; endpoint behavior, workers and deployment remain unverified.
-- Nexus AI and EC Tech Hub documentation intentionally avoids asserting product workflows not confirmed in source.
-- All Things Store supplier and payment scripts must not be run against production accounts during a documentation review.
-- LX Music contains separate local-client and server-side persistence implementations; integration is not established by the documentation pass. Its identified password-hashing and backend configuration risks require code changes, not just documentation.
-- Synapse's security and extension handoff requirements remain release gates.
-- Client projects require approval before publishing institutional claims, customer data, brand assets or confidential implementation details.
-- CI claims must cite exact commit-associated workflow runs. No builds or tests were executed as part of this documentation pass.
+- **LX Music:** the Flutter client and Express backend have separate persistence implementations; integration is not established. The local client password verifier and backend development JWT fallback require engineering remediation before production.
+- **LX MIS:** the API build script currently suppresses TypeScript compiler failures with `|| true`. This is recorded as a release blocker.
+- **Vista Watch:** the README identifies a default-branch/release-source mismatch that requires reconciliation before future release commits.
+- **LX Mail Intelligence:** the README identifies missing authentication and tenant isolation in Worker APIs. Real mailbox credentials must not be used until that is fixed.
+- **Incognito Party:** anonymous social functionality requires independently tested moderation, abuse prevention, privacy and RLS controls.
+- **Shopify administration tooling:** destructive operations must require explicit confirmation and must not be automatically retried.
+- **All Things Store:** supplier synchronization and webhook scripts may affect external accounts; they must be reviewed and run only in controlled environments.
+- **PrepPro:** NSC/CAPS resource claims and AI tutoring require source validation, rights review and qualified educational review.
+- **The Bishop:** ingestion commands do not prove that upstream data is licensed, validated or suitable for redistribution.
+- **VPN software:** a declared client build is not evidence of a secure tunnel; real-device and DNS/IPv6 leak tests remain necessary.
+- **Empty projects:** product specifications must not be invented from repository names.
 
-## Next audit sequence
+## Verification performed
 
-1. Restore reliable private-repository content retrieval and audit all 14 private repositories individually.
-2. Inspect source, manifests, docs trees and workflows for the remaining public repositories; reconcile every README link.
-3. Execute the declared build, lint and test commands in a clean environment where safe, then record exact evidence.
-4. Review security configuration, dependencies, licenses, deployment, rollback and production behavior separately from documentation quality.
-5. Score each repository against the 100-point rubric, with evidence and unresolved gaps.
+- README navigation was fetched and confirmed for all twenty repositories changed in this pass.
+- Documentation index files were fetched and confirmed for nineteen repositories; the empty project instead contains a brief-required document.
+- Repository source and package manifests were inspected where relevant to avoid inventing architecture or commands.
+- No application source, secrets, repository visibility or deployment settings were changed.
+- No builds, tests, migrations, live API calls, production smoke tests or penetration tests were executed.
 
-**Overall status:** Seven repositories received targeted documentation additions or updates. The public README inventory has been reviewed, but the full 43-repository documentation programme is not complete. No portfolio-wide 9/10 rating is claimed.
+## Remaining work
 
+1. Individually score all 43 repositories using the 100-point rubric.
+2. Reconcile every existing documentation link and claim against source.
+3. Run declared build, lint and test commands in clean, safe environments.
+4. Review licenses, upstream provenance, client permissions and content rights.
+5. Review security, dependencies, deployment, backups, monitoring and rollback separately.
+6. Record CI and production evidence against exact commits and environments.
 
-## Follow-up work completed — 21 December 2026
-
-The documentation pass was expanded after the initial inventory. A total of **18 repositories** received new or expanded documentation and README navigation:
-
-**Public repositories:** Crane International, LX Music, Synapse Social, Nexus AI, EC Tech Hub, All Things Store, the separate mining-education website, Hookd and Incognito Party.
-
-**Private repositories:** TextToPDF AI, LXPORTAL CRM, PrepPro, The Bishop, LX MIS, LX Shopify Admin MCP, the secondary LXPORTAL CRM repository, Vista Operations Console and Vyralynx.
-
-Verification performed after writing:
-- README navigation was fetched and confirmed for all 18 updated repositories.
-- A `docs/DOCS_INDEX.md` was fetched and confirmed in 17 repositories.
-- Vyralynx was confirmed empty before the documentation-only project brief requirement was added.
-- No source code, application behavior, secrets, deployment settings or repository visibility was changed.
-- No builds, tests, migrations, API calls against live systems or production smoke tests were run.
-
-## Remaining portfolio work
-
-This is now a substantially improved documentation baseline, but it is **not a completed 43-repository audit**. The remaining work is to score each repository individually, verify all relative links, reconcile existing specifications with source, inspect licenses/provenance and run safe verification commands. Production-sensitive checks require isolated test environments and must not be performed against customer data or live commerce/education systems without approval.
-
-**Updated overall status:** 18 repositories received documentation changes; the README/index presence checks passed for those changes. The rest of the portfolio still requires individual rubric scoring and source/CI/deployment verification. No 9/10 portfolio-wide score is claimed.
+**Updated status:** Twenty repositories received documentation updates, and README navigation checks passed for all twenty. This is a strong documentation improvement pass, not a completed technical audit or a portfolio-wide 9/10 certification.
