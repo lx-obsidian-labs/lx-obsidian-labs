@@ -11,13 +11,13 @@ The standard covers purpose/audience, maturity honesty, reproducible setup, arch
 
 ## Changes committed
 
-**Twenty repositories received new or expanded documentation and README navigation:**
+**Twenty repositories received substantive documentation packs or expansions:**
 
-- Nine public repositories received documentation updates.
+- Nine public repositories received product/architecture/status/security/testing documentation.
 - Eleven private repositories received documentation updates.
-- README navigation was fetched and confirmed for all twenty updated repositories.
-- A documentation index was fetched and confirmed in nineteen repositories.
-- One empty repository received a README and a project-brief-required document instead of invented product specifications.
+- README navigation was fetched and confirmed for all twenty substantive documentation updates.
+
+A second portfolio-wide discoverability pass established a documentation index for **all 29 public repositories**: nineteen missing indexes were added and linked from their READMEs; the other ten already had an index or central documentation entry. One additional private repository received a documentation index. One empty private project received a README and a project-brief-required document instead of invented product specifications.
 
 Private repository names and links are intentionally omitted from this public portfolio report.
 
@@ -69,8 +69,9 @@ One secondary CRM workspace was found to match the primary CRM's inspected app m
 
 ## Verification performed
 
-- README navigation was fetched and confirmed for all twenty repositories changed in this pass.
-- Documentation index files were fetched and confirmed for nineteen repositories; the empty project instead contains a brief-required document.
+- README navigation was fetched and confirmed for the twenty substantive documentation updates.
+- Documentation indexes now exist for all 29 public repositories, with links added to the relevant READMEs; a separate index was also added to a private multi-app repository.
+- The empty private project has a README and brief-required document instead of invented product specifications.
 - Repository source and package manifests were inspected where relevant to avoid inventing architecture or commands.
 - No application source, secrets, repository visibility or deployment settings were changed.
 - No builds, tests, migrations, live API calls, production smoke tests or penetration tests were executed.
@@ -84,4 +85,4 @@ One secondary CRM workspace was found to match the primary CRM's inspected app m
 5. Review security, dependencies, deployment, backups, monitoring and rollback separately.
 6. Record CI and production evidence against exact commits and environments.
 
-**Updated status:** Twenty repositories received documentation updates, and README navigation checks passed for all twenty. This is a strong documentation improvement pass, not a completed technical audit or a portfolio-wide 9/10 certification.
+**Updated status:** Twenty repositories received substantive documentation improvements, and all 29 public repositories now have a documentation index or equivalent linked entry point. This is a strong documentation standardization pass, not a completed technical audit or a portfolio-wide 9/10 certification.
