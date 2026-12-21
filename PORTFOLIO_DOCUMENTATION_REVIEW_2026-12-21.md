@@ -53,11 +53,11 @@ Other public README reviews covered [LX Obsidian Labs Website](https://github.co
 
 ## Private repository review boundary
 
-The account inventory confirms 14 private repositories. Repository metadata is visible, but content retrieval for the requested private paths returned GitHub 404 responses in this review. One nested README in a private project was retrievable and was still generic Next.js boilerplate.
+The account inventory confirms 14 private repositories. Source and manifest inspection was possible for the selected private projects, and nine private repositories received documentation updates during the follow-up pass. The private inventory is intentionally not enumerated in this public report.
 
-I have **not** guessed at private product specifications or written documentation into repositories whose source could not be inspected. This avoids inventing architecture, setup commands, security posture or feature claims. Private-repository documentation remains an explicit outstanding workstream until file-content access is available through the connected GitHub integration.
+Five other private projects already had substantial documentation or were empty/placeholder repositories requiring an approved brief. The empty project received a README and a brief-required document rather than invented product specifications.
 
-The private inventory is intentionally not enumerated in this public report.
+The secondary CRM repository was found to have the same inspected app package, README and Prisma schema as the primary CRM. Its documentation now records the duplicate/alternate-repository question and advises against maintaining two production sources of truth until ownership is confirmed.
 
 ## Evidence-based risks and open work
 
@@ -80,3 +80,25 @@ The private inventory is intentionally not enumerated in this public report.
 5. Score each repository against the 100-point rubric, with evidence and unresolved gaps.
 
 **Overall status:** Seven repositories received targeted documentation additions or updates. The public README inventory has been reviewed, but the full 43-repository documentation programme is not complete. No portfolio-wide 9/10 rating is claimed.
+
+
+## Follow-up work completed — 21 December 2026
+
+The documentation pass was expanded after the initial inventory. A total of **18 repositories** received new or expanded documentation and README navigation:
+
+**Public repositories:** Crane International, LX Music, Synapse Social, Nexus AI, EC Tech Hub, All Things Store, the separate mining-education website, Hookd and Incognito Party.
+
+**Private repositories:** TextToPDF AI, LXPORTAL CRM, PrepPro, The Bishop, LX MIS, LX Shopify Admin MCP, the secondary LXPORTAL CRM repository, Vista Operations Console and Vyralynx.
+
+Verification performed after writing:
+- README navigation was fetched and confirmed for all 18 updated repositories.
+- A `docs/DOCS_INDEX.md` was fetched and confirmed in 17 repositories.
+- Vyralynx was confirmed empty before the documentation-only project brief requirement was added.
+- No source code, application behavior, secrets, deployment settings or repository visibility was changed.
+- No builds, tests, migrations, API calls against live systems or production smoke tests were run.
+
+## Remaining portfolio work
+
+This is now a substantially improved documentation baseline, but it is **not a completed 43-repository audit**. The remaining work is to score each repository individually, verify all relative links, reconcile existing specifications with source, inspect licenses/provenance and run safe verification commands. Production-sensitive checks require isolated test environments and must not be performed against customer data or live commerce/education systems without approval.
+
+**Updated overall status:** 18 repositories received documentation changes; the README/index presence checks passed for those changes. The rest of the portfolio still requires individual rubric scoring and source/CI/deployment verification. No 9/10 portfolio-wide score is claimed.
