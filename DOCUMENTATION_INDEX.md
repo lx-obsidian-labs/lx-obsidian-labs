@@ -79,3 +79,7 @@ This index provides a single entry point for company engineering documentation. 
 ## Latest portfolio documentation pass — 21 December 2026
 
 The [portfolio review](PORTFOLIO_DOCUMENTATION_REVIEW_2026-12-21.md) now records an expanded pass across 43 repositories. Twenty repositories received substantive documentation improvements. All 43 repositories now have a documentation index or equivalent linked entry point from the root README. One empty private project received a project-brief-required document rather than invented specifications. Private repository names are intentionally omitted from this public index. Build/test/production verification and individual rubric scoring remain outstanding.
+
+## Technical audit — 21 December 2026
+
+- [Technical Audit Batch 01](TECHNICAL_AUDIT_BATCH_01_2026-12-21.md) — preliminary static scores and prioritized findings for five repositories. These scores are not certification; executable checks and remaining portfolio reviews are outstanding.
