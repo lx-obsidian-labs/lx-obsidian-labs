@@ -78,4 +78,4 @@ This index provides a single entry point for company engineering documentation. 
 
 ## Latest portfolio documentation pass — 21 December 2026
 
-The [portfolio review](PORTFOLIO_DOCUMENTATION_REVIEW_2026-12-21.md) now records an expanded pass across 43 repositories. Eighteen repositories received new or expanded docs and README navigation; all 18 README links were verified, and 17 documentation indexes were fetched successfully. Vyralynx remains a blank project awaiting an approved product brief. Build/test/production verification and individual rubric scoring remain outstanding.
+The [portfolio review](PORTFOLIO_DOCUMENTATION_REVIEW_2026-12-21.md) now records an expanded pass across 43 repositories. Twenty repositories received new or expanded documentation; all 20 README links were verified, and 19 documentation indexes were fetched successfully. One empty private project received a project-brief-required document rather than invented specifications. Private repository names are intentionally omitted from this public index. Build/test/production verification and individual rubric scoring remain outstanding.
