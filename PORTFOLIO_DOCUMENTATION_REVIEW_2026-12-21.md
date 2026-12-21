@@ -62,7 +62,7 @@ One secondary CRM workspace was found to match the primary CRM's inspected app m
 - **Incognito Party:** anonymous social functionality requires independently tested moderation, abuse prevention, privacy and RLS controls.
 - **Shopify administration tooling:** destructive operations must require explicit confirmation and must not be automatically retried.
 - **All Things Store:** supplier synchronization and webhook scripts may affect external accounts; they must be reviewed and run only in controlled environments.
-- **PrepPro:** NSC/CAPS resource claims and AI tutoring require source validation, rights review and qualified educational review.
+- **A private education product:** curriculum-resource claims and AI tutoring require source validation, rights review and qualified educational review.
 - **The Bishop:** ingestion commands do not prove that upstream data is licensed, validated or suitable for redistribution.
 - **VPN software:** a declared client build is not evidence of a secure tunnel; real-device and DNS/IPv6 leak tests remain necessary.
 - **Empty projects:** product specifications must not be invented from repository names.
