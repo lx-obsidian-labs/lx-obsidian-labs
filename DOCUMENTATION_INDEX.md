@@ -85,3 +85,4 @@ The [portfolio review](PORTFOLIO_DOCUMENTATION_REVIEW_2026-12-21.md) now records
 - [Technical Audit Batch 01](TECHNICAL_AUDIT_BATCH_01_2026-12-21.md) — preliminary static scores and prioritized findings for five repositories. These scores are not certification; executable checks and remaining portfolio reviews are outstanding.
 
 - [Technical Audit Batch 02](TECHNICAL_AUDIT_BATCH_02_2026-12-21.md) — preliminary static scores and prioritized findings for five additional repositories. Executable checks and remaining portfolio reviews are outstanding.
+- [Technical Audit Batch 03](TECHNICAL_AUDIT_BATCH_03_2026-12-21.md) — preliminary static scores and prioritized findings for five additional repositories. Executable checks and the remaining portfolio reviews are outstanding.
