@@ -124,31 +124,33 @@ For employment, engineering collaboration, partnerships and client enquiries, us
 
 ## Reports & evidence (all reports)
 
-All portfolio reports and decision records in this profile repository:
+Complete index of every audit, review, evidence record, standard and template in this profile repository:
 
-- [Current GitHub portfolio audit — 18 December 2026](PORTFOLIO_AUDIT_2026-12-18.md)
-- [Technical stack and engineering capabilities](TECHNICAL_STACK.md)
-- [Historical repository audit and next steps](REPOSITORY_AUDIT_2026.md)
+**Portfolio & repository audits**
+- [GitHub portfolio audit (18 December 2026)](PORTFOLIO_AUDIT_2026-12-18.md)
+- [Repository audit and next steps](REPOSITORY_AUDIT_2026.md)
+- [Portfolio documentation review (21 December 2026)](PORTFOLIO_DOCUMENTATION_REVIEW_2026-12-21.md)
+- [Technical audit batch 01 (21 December 2026)](TECHNICAL_AUDIT_BATCH_01_2026-12-21.md)
+- [Technical audit batch 02 (21 December 2026)](TECHNICAL_AUDIT_BATCH_02_2026-12-21.md)
+- [Technical audit batch 03 (21 December 2026)](TECHNICAL_AUDIT_BATCH_03_2026-12-21.md)
+- [Technical audit batch 04 (21 December 2026)](TECHNICAL_AUDIT_BATCH_04_2026-12-21.md)
+- [Technical audit final portfolio (21 December 2026)](TECHNICAL_AUDIT_FINAL_PORTFOLIO_2026-12-21.md)
+
+**Engineering evidence, stack & standards**
+- [Engineering evidence](ENGINEERING_EVIDENCE.md)
 - [Engineering evidence register](ENGINEERING_EVIDENCE_REGISTER.md)
+- [CI evidence (7 November 2026)](CI_EVIDENCE_2026-11-07.md)
+- [Technical stack and engineering capabilities](TECHNICAL_STACK.md)
 - [Portfolio evaluation standard](PORTFOLIO_EVALUATION.md)
-- [Contribution guidelines](CONTRIBUTING.md)
+- [Documentation quality standard](DOCUMENTATION_QUALITY_STANDARD.md)
+- [Case study template](CASE_STUDY_TEMPLATE.md)
+- [Project review template](PROJECT_REVIEW_TEMPLATE.md)
+
+**Documentation index & governance**
+- [Documentation index](DOCUMENTATION_INDEX.md)
+- [docs/ index](docs/DOCS_INDEX.md)
+- [Contributing guidelines](CONTRIBUTING.md)
 - [Security policy](SECURITY.md)
-- [Company profile](COMPANY_PROFILE.md)
-- [Product catalog](PRODUCT_CATALOG.md)
-- [Services](SERVICES.md)
-- [Projects](PROJECTS.md)
-- [Contact](CONTACT.md)
-- [Brand](BRAND.md)
-- [Quality gates](QUALITY_GATES.md)
-- [Portfolio index](PORTFOLIO.md)
-- [Roadmap](ROADMAP.md)
-- [Tasks](TASKS.md)
-- [Agent handoff](AGENT_HANDOFF.md)
-- [GitHub profile README (source copy)](GitHub_Profile_README.md)
-- [Resume (2026)](Nathan_Vilane_2026.Resume.md)
-- [ATS resume (2026)](Nathan_Vilane_2026.ATS.md)
-- [Brand one-pager (2026)](Nathan_Vilane_2026.BrandOnePager.md)
-- [docs/ index](docs/README.md) — brand assets, design tokens, case-study/report templates, screenshots/media guidance.
 
 I aim to make every repository understandable to another engineer: its purpose, setup, architecture, test strategy, security considerations, known limitations and release status should be discoverable without relying on marketing language.
 
