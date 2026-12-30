@@ -43,6 +43,8 @@ These projects demonstrate different parts of my engineering practice. Their imp
 | --- | --- | --- |
 | **LX Obsidian Portal** | Company platform, product catalogue, lead workflows and Cloudflare application architecture | [Explore](https://github.com/lx-obsidian-labs/lx-obsidian-portal) |
 | **Revona CLI** | Python developer tooling and AI-assisted engineering workflows | [Explore](https://github.com/lx-obsidian-labs/revona-cli) |
+| **PRIMORA** | Programming language research: .pri specification, Python interpreter, AST/compiler experiments and browser playground | [Explore](https://github.com/lx-obsidian-labs/PRIMORA) |
+| **Synapse Social** | Social media management monorepo with Next.js web app, browser extension workflows and AI-assisted tooling | [Explore](https://github.com/lx-obsidian-labs/synapse-social) |
 | **Vista Watch** | Native Android entertainment application, TV support, AI assistant and release infrastructure | [Explore](https://github.com/lx-obsidian-labs/vista-watch) |
 | **LX Mail Intelligence** | React/TypeScript desktop workspace with Tauri and optional Cloudflare Workers | [Explore](https://github.com/lx-obsidian-labs/Lx-Mail-Intelligence) |
 | **LX Music** | Android application engineering and packaging workflows | [Explore](https://github.com/lx-obsidian-labs/lx-music) |
@@ -50,9 +52,9 @@ These projects demonstrate different parts of my engineering practice. Their imp
 | **SA Innovation College** | Education website using a headless WordPress and Next.js direction | [Explore](https://github.com/lx-obsidian-labs/sa-innovation-college) |
 | **MMS Platform** | Digital systems for mining and vocational training workflows | [Explore](https://github.com/lx-obsidian-labs/mms-platform) |
 | **All Things Store** | Ecommerce storefront and retail workflows | [Explore](https://github.com/lx-obsidian-labs/all-things-store) |
-| **LX V-Rides** | Flutter passenger/driver ride-hailing product architecture and shared design system | [Explore](https://github.com/lx-obsidian-labs/Lx-VRides) |
+| **LX V-Rides** | Flutter passenger/driver ride-hailing product architecture and shared design system | Private repository — code review on request |
 
-Other work includes Synapse Social, Nexus AI, Edu Learn, Made in Africa, EC Tech Hub, Crankified's Beauty Bar, Newton's 4th Training Academy, LX VPN, PDF Studio and additional internal product experiments. Private and client-specific repositories are not represented as public source code.
+Other work includes Nexus AI, Edu Learn, Made in Africa, EC Tech Hub, Crankified's Beauty Bar, Newton's 4th Training Academy, LX VPN, PDF Studio and additional internal product experiments. Private and client-specific repositories are not represented as public source code.
 
 ## Building products with commercial context
 
