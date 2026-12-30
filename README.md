@@ -32,7 +32,7 @@ The technologies below reflect languages, frameworks and platforms represented a
 | Mobile and desktop | Flutter, native Android/Kotlin, Jetpack Compose, Tauri 2, Rust |
 | Data and persistence | PostgreSQL, Cloudflare D1, SQL, local application storage |
 | Cloud and delivery | Cloudflare Pages, Workers, D1, Wrangler, GitHub Actions, CI/CD |
-| AI and integrations | NVIDIA NIM, Cloudflare AI integrations, model APIs, agent workflows, TMDB and other service APIs |
+| AI and integrations | NVIDIA NIM, Cloudflare AI integrations, Model APIs, agent workflows, TMDB and other service APIs |
 | Engineering workflow | Git, GitHub, automated testing, debugging, architecture documentation, security reviews and release planning |
 
 ## Selected engineering work
@@ -117,7 +117,14 @@ For employment, engineering collaboration, partnerships and client enquiries, us
 
 ---
 
-## Review the engineering evidence
+## Critical positions & delivery scope
+
+- **Founder / Software Engineer / Product Builder — LX Obsidian Labs** (Eswatini 2016; continued from South Africa, 2020–present): own product discovery, architecture, implementation, delivery, documentation and release readiness across web, mobile, desktop, AI and cloud systems.
+- **Technical operations & education support (training/lab environments):** hands-on workstation/lab setup, exam-readiness support, software troubleshooting and practical learner support.
+
+## Reports & evidence (all reports)
+
+All portfolio reports and decision records in this profile repository:
 
 - [Current GitHub portfolio audit — 18 December 2026](PORTFOLIO_AUDIT_2026-12-18.md)
 - [Technical stack and engineering capabilities](TECHNICAL_STACK.md)
@@ -125,6 +132,23 @@ For employment, engineering collaboration, partnerships and client enquiries, us
 - [Engineering evidence register](ENGINEERING_EVIDENCE_REGISTER.md)
 - [Portfolio evaluation standard](PORTFOLIO_EVALUATION.md)
 - [Contribution guidelines](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Company profile](COMPANY_PROFILE.md)
+- [Product catalog](PRODUCT_CATALOG.md)
+- [Services](SERVICES.md)
+- [Projects](PROJECTS.md)
+- [Contact](CONTACT.md)
+- [Brand](BRAND.md)
+- [Quality gates](QUALITY_GATES.md)
+- [Portfolio index](PORTFOLIO.md)
+- [Roadmap](ROADMAP.md)
+- [Tasks](TASKS.md)
+- [Agent handoff](AGENT_HANDOFF.md)
+- [GitHub profile README (source copy)](GitHub_Profile_README.md)
+- [Resume (2026)](Nathan_Vilane_2026.Resume.md)
+- [ATS resume (2026)](Nathan_Vilane_2026.ATS.md)
+- [Brand one-pager (2026)](Nathan_Vilane_2026.BrandOnePager.md)
+- [docs/ index](docs/README.md) — brand assets, design tokens, case-study/report templates, screenshots/media guidance.
 
 I aim to make every repository understandable to another engineer: its purpose, setup, architecture, test strategy, security considerations, known limitations and release status should be discoverable without relying on marketing language.
 
