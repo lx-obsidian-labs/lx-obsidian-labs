@@ -5,7 +5,7 @@
 
 I am the founder of **LX Obsidian Labs**, an African software engineering studio founded in Eswatini in 2016 and continued from South Africa after my relocation in 2020. I am based in Middelburg, Mpumalanga, South Africa, and available for software engineering opportunities, remote collaboration and international projects.
 
-[Company website](https://www.lxobsidianportal.co.za) · [Company portfolio](https://www.lxobsidianportal.co.za/portfolio) · [Contact directory](https://www.lxobsidianportal.co.za/about) · [Email Nathan](mailto:nathan@lxobsidianportal.co.za)
+[Company website](https://www.lxobsidianportal.co.za) · [Company portfolio](https://www.lxobsidianportal.co.za/portfolio) · [Contact directory](https://www.lxobsidianportal.co.za/about) · [Email Nathan](mailto:nathan@lxobsidianportal.co.za) | Portfolio: https://www.lxobsidianportal.co.za/nathan-vilane
 
 ---
 
@@ -123,6 +123,8 @@ For employment, engineering collaboration, partnerships and client enquiries, us
 
 - **Founder / Software Engineer / Product Builder — LX Obsidian Labs** (Eswatini 2016; continued from South Africa, 2020–present): own product discovery, architecture, implementation, delivery, documentation and release readiness across web, mobile, desktop, AI and cloud systems.
 - **Technical operations & education support (training/lab environments):** hands-on workstation/lab setup, exam-readiness support, software troubleshooting and practical learner support.
+- **Technical, industrial & safety qualifications:** NATED chemical, electrical and mechanical engineering (N3–N4, N4–N5), N4 Millwright (100% mathematics) and N5 Business Management; mining machinery and articulated dump truck qualifications; First Aid Levels 1–3, fire watcher and SHE representative certification; Associate Diploma in Architecture (Limkokwing University, Eswatini).
+
 
 ## Reports & evidence (all reports)
 
